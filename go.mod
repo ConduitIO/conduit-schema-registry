@@ -1,6 +1,6 @@
 module github.com/conduitio/conduit-schema-registry
 
-go 1.24.2
+go 1.26.0
 
 require (
 	github.com/conduitio/conduit-commons v0.6.0
@@ -8,7 +8,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/matryer/is v1.4.1
 	github.com/neilotoole/slogt v1.1.0
-	github.com/twmb/franz-go/pkg/sr v1.7.0
+	github.com/twmb/franz-go/pkg/sr v1.9.0
 	github.com/twmb/go-cache v1.3.0
 	go.uber.org/mock v0.6.0
 )
